@@ -21,6 +21,8 @@ local secrets.toml file.
 2) to run locally:   
   camera:  uv run streamlit run ./src/d070_gsht_watermeter_llm_py/meter.py
 
-  graph:   uv run streamlit run ./src/d058_watermeter_llm_py/graph.py
+  graph:   uv run streamlit run ./src/d070_gsht_watermeter_llm_py/graph.py
 
     ====================
+
+    git tag -a v2.3 -m "Release version 2.3"

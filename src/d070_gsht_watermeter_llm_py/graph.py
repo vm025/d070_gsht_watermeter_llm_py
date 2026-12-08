@@ -206,7 +206,8 @@ def main() -> None:
     names = [n for n, _ in tabs]
     with st.sidebar:
         st.header("⚙️ Options")
-        choice = st.selectbox("Month", names + [ALL], index=len(names) - 1)
+        # choice = st.selectbox("Month", names + [ALL], index=len(names) - 1)
+        choice = st.selectbox("Month", names + [ALL], index=len(names) - 4)  # to shows dec 2026.
         kind = st.radio("Graph type", ["Bar", "Line"], horizontal=True)
 
     if choice == ALL:
